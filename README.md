@@ -4,10 +4,11 @@
 
 <br/>
 
-<a href="https://monasser.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-monasser.vercel.app-7B68EE?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://monasser.vercel.app/"><img src="https://img.shields.io/static/v1?label=PORTFOLIO&message=%E2%80%8B&color=7B68EE&labelColor=7B68EE&style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://flowcv.com/resume/8vsebds15gjq"><img src="https://img.shields.io/badge/Resume-Download_CV-E4B45F?style=for-the-badge&logo=adobeacrobatreader&logoColor=0B1220" alt="Resume" /></a>
 <a href="https://www.linkedin.com/in/mohamed-nasser2001/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:mohamed.bn.nasser2001@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mohamed.bn.nasser2001@gmail.com"><img src="https://img.shields.io/static/v1?label=EMAIL&message=%E2%80%8B&color=D14836&labelColor=D14836&style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://monasser.vercel.app/#contact"><img src="https://img.shields.io/static/v1?label=SAY%20HELLO&message=%E2%80%8B&color=7B68EE&labelColor=7B68EE&style=for-the-badge&logo=vercel&logoColor=white" alt="Say hello" /></a>
 <a href="https://wa.me/201027652773"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 
 <br/><br/>
