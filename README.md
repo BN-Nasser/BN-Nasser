@@ -37,19 +37,25 @@ Open to **AI engineering roles and research collaborations** in robotics, edge A
 
 ## Selected work
 
-**Autonomous Indoor Delivery Robot** · graduation project
+#### Autonomous Indoor Delivery Robot
+Graduation project · ROS 2 · Nav2 · SLAM · YOLOv8 · llama.cpp · Whisper · Streamlit
+
 A 23-package ROS 2 system with Nav2 and SLAM, 95% obstacle avoidance, QR authentication and a bilingual voice assistant (llama.cpp + Whisper) on a Raspberry Pi 4, driven from an Android dashboard.
-`ROS 2` `Nav2` `SLAM` `YOLOv8` `llama.cpp` `Whisper` `Streamlit`
+
 [Repository](https://github.com/BN-Nasser/Autonomous-Delivery-Robot) · [Case study](https://monasser.vercel.app/#projects)
 
-**Real-Time Driver Monitoring System**
+#### Real-Time Driver Monitoring System
+YOLOv8 · ONNX · MediaPipe · InsightFace · PyTorch · Streamlit
+
 Multi-modal safety detection fusing YOLOv8, MediaPipe and InsightFace. 99.8% accuracy across 15+ safety events, 45 ms inference on CPU, 80% fewer false alerts after ONNX quantisation.
-`YOLOv8` `ONNX` `MediaPipe` `InsightFace` `PyTorch` `Streamlit`
+
 [Case study](https://monasser.vercel.app/#projects)
 
-**Industrial Predictive Maintenance**
+#### Industrial Predictive Maintenance
+XGBoost · scikit-learn · SMOTE · Pandas · Streamlit
+
 Two-stage pipeline: 98.9% anomaly detection and a 92.8% root-cause classifier over 10K+ samples. SMOTE lifted rare-fault recall from 45% to 78%.
-`XGBoost` `scikit-learn` `SMOTE` `Pandas` `Streamlit`
+
 [Repository](https://github.com/BN-Nasser/predictive-maintenance-system)
 
 ## Toolkit
@@ -66,10 +72,14 @@ Two-stage pipeline: 98.9% anomaly detection and a 92.8% root-cause classifier ov
 
 ## Experience
 
-**AI & Data Science Trainee** · Digital Egypt Pioneers Initiative (DEPI) · 12/2025 to present
+#### AI & Data Science Trainee
+Digital Egypt Pioneers Initiative (DEPI) · 12/2025 to present
+
 Generative AI track: three end-to-end pipelines with GANs, LLMs and transformers, 85%+ average accuracy across NLP and vision tasks on 10K+ samples. Capstone is a RAG question-answering system over 8K+ documents.
 
-**AI Engineering Trainee** · Summit Technology Solutions · 08/2025 to 01/2026
+#### AI Engineering Trainee
+Summit Technology Solutions · 08/2025 to 01/2026
+
 Driver monitoring at 99.8% accuracy, an Arabic Sign Language translator (120+ signs at 30 FPS, 94% accuracy), and quantised ONNX models running at 45 ms on edge hardware.
 
 ## Certifications
