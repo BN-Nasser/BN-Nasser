@@ -94,7 +94,7 @@ Driver monitoring at 99.8% accuracy, an Arabic Sign Language translator (120+ si
 <div align="center">
 <img width="100%" src="https://github-readme-stats.vercel.app/api?username=BN-Nasser&show_icons=true&hide_border=true&bg_color=0B1220&title_color=E4B45F&icon_color=7B68EE&text_color=C9D3E4&rank_icon=github" alt="GitHub stats" />
 <br/><br/>
-<img width="100%" src="https://streak-stats.demolab.com?user=BN-Nasser&hide_border=true&background=0B1220&stroke=E4B45F&ring=E4B45F&fire=7B68EE&currStreakLabel=E4B45F&sideLabels=C9D3E4&dates=6E7C92" alt="Streak" />
+<img width="100%" src="https://streak-stats.demolab.com?user=BN-Nasser&hide_border=true&background=0B1220&stroke=E4B45F&ring=E4B45F&fire=7B68EE&currStreakNum=E6EAF2&sideNums=E6EAF2&currStreakLabel=E4B45F&sideLabels=8C99B0&dates=6E7C92" alt="Streak" />
 <br/><br/>
 <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BN-Nasser&layout=compact&langs_count=8&hide_border=true&bg_color=0B1220&title_color=E4B45F&text_color=C9D3E4" alt="Top languages" />
 </div>
