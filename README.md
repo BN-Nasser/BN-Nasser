@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Mohamed Nasser, AI Engineer" width="100%" />
+<img src="banner.svg" alt="Mohamed Nasser, AI Engineer" width="100%" />
 
 <br/>
 
@@ -97,7 +97,7 @@ Driver monitoring at 99.8% accuracy, an Arabic Sign Language translator (120+ si
 
 <br/><br/>
 
-<img src="assets/footer.svg" alt="Let's build something that moves" width="100%" />
+<img src="footer.svg" alt="Let's build something that moves" width="100%" />
 
 <br/><br/>
 
