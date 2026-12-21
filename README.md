@@ -20,7 +20,7 @@
 
 ## About
 
-I'm a **mechatronics engineer working as an AI engineer**: autonomous systems, computer vision and generative AI that has to run on real hardware, not only in a notebook.
+I'm an **AI engineer** focused on autonomous systems, computer vision and generative AI that has to run on real hardware, not only in a notebook.
 
 I build the whole path: the ROS 2 stack, the model, the quantised ONNX that keeps inference at 45 ms on a Pi, and the dashboard that makes the result readable. My graduation project was a delivery robot with a 23-package ROS 2 architecture; my most recent work has been real-time driver monitoring at 99.8% accuracy.
 
@@ -97,6 +97,18 @@ Driver monitoring at 99.8% accuracy, an Arabic Sign Language translator (120+ si
 <img width="100%" src="https://streak-stats.demolab.com?user=BN-Nasser&hide_border=true&background=0B1220&stroke=E4B45F&ring=E4B45F&fire=7B68EE&currStreakNum=E6EAF2&sideNums=E6EAF2&currStreakLabel=E4B45F&sideLabels=8C99B0&dates=6E7C92" alt="Streak" />
 <br/><br/>
 <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BN-Nasser&layout=compact&langs_count=8&hide_border=true&bg_color=0B1220&title_color=E4B45F&text_color=C9D3E4" alt="Top languages" />
+</div>
+
+## Contribution animation
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BN-Nasser/BN-Nasser/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BN-Nasser/BN-Nasser/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/BN-Nasser/BN-Nasser/output/pacman-contribution-graph.svg" width="100%" />
+</picture>
+
 </div>
 
 ---
