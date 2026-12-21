@@ -115,7 +115,7 @@
     <rect x="88" y="286" width="112" height="3" rx="1.5" fill="url(#gold)"/>
 
     <text x="88" y="342" class="ui" font-size="34" fill="url(#roleLine)">Generative AI on the edge · ROS 2 · Computer vision</text>
-    <text x="88" y="386" class="ui" font-size="20" fill="#6E7C92">Mechatronics engineer building autonomous systems that see, decide and move.</text>
+    <text x="88" y="386" class="ui" font-size="20" fill="#6E7C92">AI engineer building autonomous systems that see, decide and move.</text>
 
     <rect x="88" y="438" width="1264" height="1" fill="url(#hair)"/>
 
