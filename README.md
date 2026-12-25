@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BN-Nasser/BN-Nasser/main/banner-v6.svg" alt="Mohamed Nasser, AI Engineer" width="100%" />
+<img src="https://raw.githubusercontent.com/BN-Nasser/BN-Nasser/main/banner-v7.svg" alt="Mohamed Nasser, AI Engineer" width="100%" />
 
 <br/>
 
