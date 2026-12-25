@@ -67,7 +67,7 @@ An agentic AI assistant built with LangChain and LangGraph, traced with LangSmit
 ## Toolkit
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,opencv,sklearn,docker,linux,git,github,raspberrypi,bash&perline=12" alt="Toolkit" />
+<img src="https://skillicons.dev/icons?i=python,cpp,ros,pytorch,tensorflow,opencv,sklearn,mysql,sqlite,docker,linux,ubuntu,git,github,raspberrypi,arduino,js,ts,react,electron,supabase,firebase,vscode,bash&perline=12" alt="Toolkit" />
 </div>
 
 - **Robotics:** ROS 2 Humble, Nav2, SLAM, Gazebo, EKF sensor fusion, path planning
