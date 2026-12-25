@@ -6,43 +6,16 @@
       <stop offset="52%" stop-color="#0B1220"/>
       <stop offset="100%" stop-color="#05070C"/>
     </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFEBC6"/>
-      <stop offset="48%" stop-color="#E4B45F"/>
-      <stop offset="100%" stop-color="#A9711F"/>
-    </linearGradient>
-    <linearGradient id="roleLine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#D3DBE9"/>
-      <stop offset="100%" stop-color="#8C99B0"/>
-    </linearGradient>
-    <linearGradient id="sweep1" x1="0" y1="1" x2="0.9" y2="0">
-      <stop offset="0%" stop-color="#E4B45F" stop-opacity="0.00"/>
-      <stop offset="100%" stop-color="#E4B45F" stop-opacity="0.22"/>
-    </linearGradient>
-    <linearGradient id="sweep2" x1="0" y1="1" x2="0.9" y2="0">
-      <stop offset="0%" stop-color="#E4B45F" stop-opacity="0.00"/>
-      <stop offset="100%" stop-color="#E4B45F" stop-opacity="0.10"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="82%" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
     <radialGradient id="glowV" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#6F5BE8" stop-opacity="0.26"/>
+      <stop offset="0%" stop-color="#6F5BE8" stop-opacity="0.30"/>
       <stop offset="100%" stop-color="#6F5BE8" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowG" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#E4B45F" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#E4B45F" stop-opacity="0.20"/>
       <stop offset="100%" stop-color="#E4B45F" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="vig" cx="50%" cy="50%" r="72%">
-      <stop offset="50%" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.60"/>
-    </radialGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
     <clipPath id="frame"><rect x="0" y="0" width="1440" height="520" rx="28"/></clipPath>
     <style>
@@ -50,22 +23,20 @@
       .ui { font-family: Inter, 'Segoe UI', system-ui, Roboto, Helvetica, Arial, sans-serif; }
     </style>
   </defs>
-
   <g clip-path="url(#frame)">
     <rect width="1440" height="520" fill="url(#bg)"/>
     <rect width="1440" height="520" fill="url(#grid)"/>
-    <circle cx="1205" cy="60" r="420" fill="url(#glowV)"/>
-    <circle cx="60" cy="510" r="360" fill="url(#glowG)"/>
-
-    <!-- sensor sweep, cropped by the frame edge -->
-    <g transform="translate(1290 246)">
-      <g fill="none">
-        <circle r="220" stroke="#FFFFFF" stroke-opacity="0.14"/>
-        <circle r="170" stroke="#FFFFFF" stroke-opacity="0.09" stroke-dasharray="2 7"/>
-        <circle r="120" stroke="#FFFFFF" stroke-opacity="0.07"/>
-        <circle r="70" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    <circle cx="1210" cy="40" r="420" fill="url(#glowV)"/>
+    <circle cx="40" cy="520" r="360" fill="url(#glowG)"/>
+    <g transform="translate(1190 260)">
+      <path d="M 0 0 L 195 -103 A 220 220 0 0 1 217 37 Z" fill="#E4B45F" fill-opacity="0.22"/>
+      <g fill="none" stroke="#FFFFFF">
+        <circle r="220" stroke-opacity="0.16"/>
+        <circle r="170" stroke-opacity="0.11"/>
+        <circle r="120" stroke-opacity="0.08"/>
+        <circle r="70" stroke-opacity="0.06"/>
       </g>
-      <g stroke="#FFFFFF" stroke-opacity="0.07">
+      <g stroke="#FFFFFF" stroke-opacity="0.08">
         <line x1="0" y1="0" x2="0" y2="-220"/>
         <line x1="0" y1="0" x2="190.5" y2="-110"/>
         <line x1="0" y1="0" x2="190.5" y2="110"/>
@@ -73,58 +44,24 @@
         <line x1="0" y1="0" x2="-190.5" y2="110"/>
         <line x1="0" y1="0" x2="-190.5" y2="-110"/>
       </g>
-      <g stroke="#FFFFFF" stroke-opacity="0.20">
-        <line x1="0" y1="-220" x2="0" y2="-206"/>
-        <line x1="190.5" y1="-110" x2="178.6" y2="-103.1"/>
-        <line x1="190.5" y1="110" x2="178.6" y2="103.1"/>
-        <line x1="0" y1="220" x2="0" y2="206"/>
-        <line x1="-190.5" y1="110" x2="-178.6" y2="103.1"/>
-        <line x1="-190.5" y1="-110" x2="-178.6" y2="-103.1"/>
+      <circle r="7" fill="#E4B45F"/>
+      <g fill="#E4B45F">
+        <circle cx="-160" cy="-58" r="6"/>
+        <circle cx="105" cy="58" r="6"/>
+        <circle cx="-95" cy="165" r="6"/>
+        <circle cx="160" cy="-58" r="6"/>
       </g>
-      <path d="M0 0 L-19.2 -219.2 A220 220 0 0 1 110 -190.5 Z" fill="url(#sweep1)"/>
-      <path d="M0 0 L-126.2 -180.2 A220 220 0 0 1 -19.2 -219.2 Z" fill="url(#sweep2)"/>
-      <line x1="0" y1="0" x2="110" y2="-190.5" stroke="#E4B45F" stroke-opacity="0.9" stroke-width="1.6"/>
-      <path d="M-38.2 -216.7 A220 220 0 0 1 155.6 -155.6" fill="none" stroke="url(#gold)" stroke-width="2.6" stroke-linecap="round"/>
-
-      <g fill="none" stroke="#E4B45F" stroke-opacity="0.34">
-        <circle cx="-70" cy="-30" r="9"/>
-        <circle cx="-70" cy="-30" r="18" stroke-opacity="0.14"/>
+      <g fill="none" stroke="#E4B45F" stroke-opacity="0.55">
+        <circle cx="-160" cy="-58" r="14"/>
+        <circle cx="105" cy="58" r="14"/>
+        <circle cx="-95" cy="165" r="14"/>
+        <circle cx="160" cy="-58" r="14"/>
       </g>
-      <circle cx="-70" cy="-30" r="3.6" fill="#E4B45F"/>
-
-      <g fill="none" stroke="#43D9C0" stroke-opacity="0.34">
-        <circle cx="40" cy="-120" r="8"/>
-      </g>
-      <circle cx="40" cy="-120" r="3.2" fill="#43D9C0"/>
-
-      <circle cx="120" cy="60" r="3" fill="#E4B45F"/>
-      <circle cx="-30" cy="150" r="2.8" fill="#8C99B0"/>
-      <circle r="2.6" fill="#FFFFFF"/>
     </g>
-
-    <!-- monogram -->
-    <g>
-      <rect x="88" y="86" width="62" height="62" rx="16" fill="#E4B45F" fill-opacity="0.05" stroke="url(#gold)" stroke-opacity="0.8"/>
-      <text x="119" y="125" text-anchor="middle" class="ui" font-size="23" font-weight="600" letter-spacing="2.5" fill="url(#gold)">MN</text>
-    </g>
-
-    <text x="174" y="112" class="ui" font-size="17" letter-spacing="6.5" fill="#C9A45E">AI ENGINEER</text>
-    <text x="174" y="140" class="ui" font-size="15" letter-spacing="2.2" fill="#6E7C92">Robotics · Generative AI · Computer Vision</text>
-
-    <text x="84" y="258" class="name" font-size="84" letter-spacing="-2" fill="#FFFFFF">Mohamed Nasser</text>
-    <rect x="88" y="286" width="112" height="3" rx="1.5" fill="url(#gold)"/>
-
-    <text x="88" y="342" class="ui" font-size="34" fill="url(#roleLine)">Generative AI on the edge · ROS 2 · Computer vision</text>
-    <text x="88" y="386" class="ui" font-size="20" fill="#6E7C92">AI engineer building autonomous systems that see, decide and move.</text>
-
-    <rect x="88" y="438" width="1264" height="1" fill="url(#hair)"/>
-
-    <text x="88" y="478" class="ui" font-size="16" letter-spacing="2.6" fill="#7C8AA3">MONASSER.VERCEL.APP</text>
-    <text x="560" y="478" class="ui" font-size="16" letter-spacing="2.6" fill="#5F6B80">99.8% DRIVER-STATE ACCURACY</text>
-    <text x="952" y="478" class="ui" font-size="16" letter-spacing="2.6" fill="#5F6B80">45 MS INFERENCE</text>
-    <text x="1352" y="478" class="ui" font-size="16" letter-spacing="2.6" fill="#7C8AA3" text-anchor="end">MENOUFIA, EG</text>
-
-    <rect width="1440" height="520" fill="url(#vig)"/>
+    <text x="90" y="168" class="name" font-size="76" letter-spacing="1" fill="#F5F0E6">MOHAMED NASSER</text>
+    <rect x="92" y="196" width="208" height="6" rx="3" fill="#E4B45F"/>
+    <text x="90" y="272" class="name" font-size="44" fill="#E4B45F">AI Engineer</text>
+    <text x="90" y="322" class="ui" font-size="27" fill="#C9D3E4">Robotics &#183; ROS 2 &#183; Computer Vision &#183; Generative AI</text>
   </g>
-  <rect x="0.5" y="0.5" width="1439" height="519" rx="28" fill="none" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect x="0.5" y="0.5" width="1439" height="519" rx="28" fill="none" stroke="#FFFFFF" stroke-opacity="0.12"/>
 </svg>
