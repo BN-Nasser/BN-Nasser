@@ -20,7 +20,7 @@
 
 ## About
 
-I'm an **AI engineer** focused on autonomous systems, computer vision and generative AI that has to run on real hardware, not only in a notebook.
+I'm an **AI engineer** focused on autonomous systems, agentic AI, computer vision and generative AI that has to run on real hardware, not only in a notebook.
 
 I build the whole path: the ROS 2 stack, the model, the quantised ONNX that keeps inference at 45 ms on a Pi, and the dashboard that makes the result readable. My graduation project was a delivery robot with a 23-package ROS 2 architecture; my most recent work has been real-time driver monitoring at 99.8% accuracy.
 
@@ -31,7 +31,8 @@ Open to **AI engineering roles and research collaborations** in robotics, edge A
 | Area | What I work on |
 | :--- | :--- |
 | **Robotics** | ROS 2 Humble, Nav2, SLAM, Gazebo, sensor fusion (EKF), path planning |
-| **Generative AI** | LLMs, RAG, GANs, transformers, and getting them small enough to run on the edge |
+| **Agentic AI** | LangChain, LangGraph, LangSmith, OpenAI, RAG, tool-using agents |
+| **Generative AI** | LLMs, RAG, GANs, transformers, NLP, and getting them small enough to run on the edge |
 | **Computer vision** | YOLOv8, OpenCV, MediaPipe, InsightFace, pose estimation |
 | **Edge deployment** | Quantisation, pruning, TFLite, ONNX, llama.cpp, Raspberry Pi 4 |
 
@@ -58,6 +59,11 @@ Two-stage pipeline: 98.9% anomaly detection and a 92.8% root-cause classifier ov
 
 [Repository](https://github.com/BN-Nasser/predictive-maintenance-system)
 
+#### Rafiq AI Assistant
+LangChain · LangGraph · LangSmith · OpenAI · RAG
+
+An agentic AI assistant built with LangChain and LangGraph, traced with LangSmith.
+
 ## Toolkit
 
 <div align="center">
@@ -65,10 +71,12 @@ Two-stage pipeline: 98.9% anomaly detection and a 92.8% root-cause classifier ov
 </div>
 
 - **Robotics:** ROS 2 Humble, Nav2, SLAM, Gazebo, EKF sensor fusion, path planning
-- **AI and deep learning:** PyTorch, TensorFlow, Hugging Face, LLMs, RAG, GANs, transformers
+- **Agentic AI and LLMs:** LangChain, LangGraph, LangSmith, OpenAI, RAG, NLP
+- **AI and deep learning:** PyTorch, TensorFlow, Hugging Face, LLMs, GANs, transformers
 - **Vision:** YOLOv8, OpenCV, MediaPipe, InsightFace, pose estimation, ONNX
 - **Edge:** quantisation, pruning, TFLite, llama.cpp, Whisper, Raspberry Pi 4
-- **Code and data:** Python, C++, SQL, Docker, Linux, Git, Streamlit, scikit-learn, XGBoost, Pandas, NumPy
+- **Languages and databases:** Python, C++, SQL
+- **Tools and data:** Docker, Linux, Git, Streamlit, scikit-learn, XGBoost, Pandas, NumPy
 
 ## Experience
 
