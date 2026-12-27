@@ -135,3 +135,5 @@ Driver monitoring at 99.8% accuracy, an Arabic Sign Language translator (120+ si
 
 </div>
 
+
+<img src="https://bn-counter.vercel.app/api/hit?site=github-profile&pixel=1" width="1" height="1" alt="">
