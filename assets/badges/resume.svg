@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="219" height="28" viewBox="0 0 219 28" role="img" aria-label="RESUME: DOWNLOAD CV">
+<title>RESUME: DOWNLOAD CV</title>
+<defs><clipPath id="r"><rect width="219" height="28" rx="6"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="97" height="28" fill="#0F172A"/>
+<rect x="97" width="122" height="28" fill="#E4B45F"/>
+<rect width="219" height="14.0" fill="#FFFFFF" opacity="0.07"/></g>
+<rect x="0.5" y="0.5" width="218" height="27" rx="5.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14"/>
+<g transform="translate(10,6.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linejoin="round"><path d="M3 1 H11 L14 4 V14 H3 Z"/><path d="M11 1 V4 H14"/></g>
+<text x="31" y="18.0" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">RESUME</text>
+<text x="107" y="18.0" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#0B1220">DOWNLOAD CV</text>
+</svg>

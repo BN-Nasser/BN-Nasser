@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="36" viewBox="0 0 760 36" role="img" aria-label="Robotics AI · ROS 2 · Computer vision / Generative AI on the edge / Autonomous systems that see, decide and move">
+<title>Robotics AI · ROS 2 · Computer vision / Generative AI on the edge / Autonomous systems that see, decide and move</title>
+<text x="380" y="24" text-anchor="middle" font-family="Fira Code,Consolas,monospace" font-size="19" fill="#E4B45F" opacity="0">Robotics AI · ROS 2 · Computer vision<animate attributeName="opacity" dur="9.6s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.040;0.290;0.333;1"/></text>
+<text x="380" y="24" text-anchor="middle" font-family="Fira Code,Consolas,monospace" font-size="19" fill="#E4B45F" opacity="0">Generative AI on the edge<animate attributeName="opacity" dur="9.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.333;0.373;0.623;0.667;1"/></text>
+<text x="380" y="24" text-anchor="middle" font-family="Fira Code,Consolas,monospace" font-size="19" fill="#E4B45F" opacity="0">Autonomous systems that see, decide and move<animate attributeName="opacity" dur="9.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.667;0.707;0.957;1.000;1"/></text>
+</svg>

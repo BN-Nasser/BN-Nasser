@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BN-Nasser/BN-Nasser/main/banner-v7.svg" alt="Mohamed Nasser, AI Engineer" width="100%" />
+<img src="banner-v7.svg" alt="Mohamed Nasser, AI Engineer" width="100%" />
 
 <br/>
 
-<a href="https://monasser.vercel.app/"><img src="https://img.shields.io/static/v1?label=PORTFOLIO&message=%E2%80%8B&color=7B68EE&labelColor=7B68EE&style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://flowcv.com/resume/8vsebds15gjq"><img src="https://img.shields.io/badge/Resume-Download_CV-E4B45F?style=for-the-badge&logo=adobeacrobatreader&logoColor=0B1220" alt="Resume" /></a>
-<a href="https://www.linkedin.com/in/mohamed-nasser2001/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mohamed.bn.nasser2001@gmail.com"><img src="https://img.shields.io/static/v1?label=EMAIL&message=%E2%80%8B&color=D14836&labelColor=D14836&style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://wa.me/201027652773"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<a href="https://monasser.vercel.app/"><img src="assets/badges/portfolio.svg" alt="Portfolio" /></a>
+<a href="https://flowcv.com/resume/8vsebds15gjq"><img src="assets/badges/resume.svg" alt="Resume" /></a>
+<a href="https://www.linkedin.com/in/mohamed-nasser2001/"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mohamed.bn.nasser2001@gmail.com"><img src="assets/badges/email.svg" alt="Email" /></a>
+<a href="https://wa.me/201027652773"><img src="assets/badges/whatsapp.svg" alt="WhatsApp" /></a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3200&pause=1200&color=E4B45F&center=true&vCenter=true&width=760&lines=Robotics+AI+%C2%B7+ROS+2+%C2%B7+Computer+vision;Generative+AI+on+the+edge;Autonomous+systems+that+see%2C+decide+and+move" alt="typing" />
+<img src="assets/typing.svg" alt="typing" />
 
 </div>
 
@@ -67,7 +67,7 @@ An agentic AI assistant built with LangChain and LangGraph, traced with LangSmit
 ## Toolkit
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,ros,pytorch,tensorflow,opencv,sklearn,mysql,sqlite,docker,linux,ubuntu,git,github,raspberrypi,arduino,js,ts,react,electron,supabase,firebase,vscode,bash&perline=12" alt="Toolkit" />
+<img src="assets/toolkit.svg" alt="Toolkit" />
 </div>
 
 - **Robotics:** ROS 2 Humble, Nav2, SLAM, Gazebo, EKF sensor fusion, path planning
@@ -100,11 +100,11 @@ Driver monitoring at 99.8% accuracy, an Arabic Sign Language translator (120+ si
 ## GitHub
 
 <div align="center">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=BN-Nasser&show_icons=true&hide_border=true&bg_color=0B1220&title_color=E4B45F&icon_color=7B68EE&text_color=C9D3E4&rank_icon=github" alt="GitHub stats" />
+<img width="100%" src="assets/github-stats.svg" alt="GitHub stats" />
 <br/><br/>
-<img width="100%" src="https://streak-stats.demolab.com?user=BN-Nasser&hide_border=true&background=0B1220&stroke=E4B45F&ring=E4B45F&fire=7B68EE&currStreakNum=E6EAF2&sideNums=E6EAF2&currStreakLabel=E4B45F&sideLabels=8C99B0&dates=6E7C92" alt="Streak" />
+<img width="100%" src="assets/contribution-activity.svg" alt="Contribution activity" />
 <br/><br/>
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BN-Nasser&layout=compact&langs_count=8&hide_border=true&bg_color=0B1220&title_color=E4B45F&text_color=C9D3E4" alt="Top languages" />
+<img width="100%" src="assets/top-languages.svg" alt="Top languages" />
 </div>
 
 ## Contribution animation
@@ -127,11 +127,11 @@ Driver monitoring at 99.8% accuracy, an Arabic Sign Language translator (120+ si
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/BN-Nasser/BN-Nasser/main/footer.svg" alt="Let's build something that moves" width="100%" />
+<img src="footer.svg" alt="Let's build something that moves" width="100%" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=BN-Nasser&style=for-the-badge&color=E4B45F" alt="Profile views" />
+<img src="assets/badges/profile-views.svg" alt="Profile views" />
 
 </div>
 
